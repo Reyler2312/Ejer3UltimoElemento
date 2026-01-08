@@ -1,0 +1,13 @@
+﻿
+
+% Predicado principal: inicializa el acumulador con el primer elemento
+ultimo_elemento([Cabeza|Cola], Ultimo) :-
+    ultimo_aux(Cola, Cabeza, Ultimo).
+
+% Caso base: cuando la lista está vacía, el acumulador es el último
+ultimo_aux([], Acumulador, Acumulador).
+
+% Caso recursivo: se actualiza el acumulador con la nueva cabeza
+ultimoaux([Cabeza|Cola], , Ultimo) :-
+    ultimo_aux(Cola, Cabeza, Ultimo).
+
